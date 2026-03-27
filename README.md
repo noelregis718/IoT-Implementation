@@ -21,14 +21,7 @@ To become the premier B2B milk supplier in West Bengal, leveraging IoT and susta
 
 West Bengal has the highest growth rate in milk production in India at **9.76%**.
 
-## 💰 Financial Projection (5-Year Plan)
-| Vertical | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Number of Cows** | 5 | 10 | 20 | 50 | 100 |
-| **Price per Liter** | ₹38 | ₹40 | ₹42 | ₹45 | ₹50 |
-| **Daily Income (Net)** | ₹5,650 | ₹11,800 | ₹24,400 | ₹63,750 | ₹140,000 |
 
-*Expected EBITDA: >50% | Capex Recovery: 5-6 Months*
 
 ## 📬 Form Submission
 -   **Formspree Integration**: Contact form uses AJAX (fetch) for seamless submission.
